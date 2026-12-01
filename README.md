@@ -3,7 +3,7 @@
 
 **Investigation 01: Money, the Naira & Nigerians**
 
-We read 12,099 public posts, comments and replies from TikTok, YouTube and Reddit, written between 29 May and 29 November 2026, to find out what Nigerians say about protecting their money. Then we set that talk against the official naira rate, inflation and the returns savings products actually advertise.
+I read 12,099 public posts, comments and replies from TikTok, YouTube and Reddit, written between 29 May and 29 November 2026, to find out what Nigerians say about protecting their money. Then I set that talk against the official naira rate, inflation and the returns savings products actually advertise.
 
 [Findings pack](exports/findings_pack/) · [Notebooks](notebooks/) · [Methodology](#methodology) · [Data and ethics](#data-and-ethics) · [Reproduce it](#reproduce-it)
 
@@ -13,7 +13,7 @@ We read 12,099 public posts, comments and replies from TikTok, YouTube and Reddi
 
 - [The short version](#the-short-version)
 - [Why this question](#why-this-question)
-- [How we investigated](#how-we-investigated)
+- [How I investigated](#how-i-investigated)
 - [How I got the data: Scrape Atlas](#how-i-got-the-data-scrape-atlas)
 - [1. Where should Ada put her money?](#1-where-should-ada-put-her-money)
 - [2. What are Nigerians talking about?](#2-what-are-nigerians-talking-about)
@@ -21,8 +21,8 @@ We read 12,099 public posts, comments and replies from TikTok, YouTube and Reddi
 - [4. Did dollar talk follow the naira?](#4-did-dollar-talk-follow-the-naira)
 - [5. Do the returns people quote beat inflation?](#5-do-the-returns-people-quote-beat-inflation)
 - [6. Who is giving the advice?](#6-who-is-giving-the-advice)
-- [7. What can we trust in this data?](#7-what-can-we-trust-in-this-data)
-- [What we learned](#what-we-learned)
+- [7. What can I trust in this data?](#7-what-can-i-trust-in-this-data)
+- [What I learned](#what-i-learned)
 - [What to take away](#what-to-take-away)
 - [Questions this raises](#questions-this-raises)
 - [Methodology](#methodology)
@@ -37,9 +37,9 @@ We read 12,099 public posts, comments and replies from TikTok, YouTube and Reddi
 
 Online, the money worry Nigerians name most is **the naira and the dollar**. It ranks first or second among named money pressures in every month we studied.
 
-But in those six months the official naira barely moved. It went from ₦1,366 per dollar in June to ₦1,350 in November, a change of about 1%, and the naira was slightly *stronger* at the end. Inflation, meanwhile, never fell below **14.1%**, and food inflation reached **20.3%**.
+But in those six months the official naira barely moved. It went from ₦1,366 per dollar in June to ₦1,350 in November, a change of about 1%, and the naira was slightly *stronger* at the end. Inflation, meanwhile, never fell below **14.1%**, and food inflation peaked at **20.3%** in July.
 
-So the conversation was watching the exchange rate, while the steadier loss was happening to prices. For someone saving ₦50,000 a month, cash and the average bank account lost ground to inflation. Saving in dollars at the official rate went nowhere. Only options paying around 16% or more kept up. Those rates exist on paper and in people's comments, but most of them are "up to" figures, past fund returns or claims nobody can check.
+So the conversation was watching the exchange rate, while the steadier loss was happening to prices. For someone saving ₦50,000 a month, cash and the average bank account lost ground to inflation. Saving in dollars at the official rate went nowhere. Only options paying more than about 14% kept up, and every one I found pays 16% or more, mostly as 'up to' rates. Those rates exist on paper and in people's comments, but most of them are "up to" figures, past fund returns or claims nobody can check.
 
 The rest of this report tests that story, and shows where it holds and where the data is too thin to say.
 
@@ -49,25 +49,25 @@ The rest of this report tests that story, and shows where it holds and where the
 
 Nigerians make money decisions in an economy where prices, the exchange rate and the returns on savings all move at once, and where trust in banks and apps is part of the decision. A lot of the advice people get now comes from strangers online: creators, commenters, and people selling something.
 
-That conversation leaves a record. We wanted to read it at scale and ask three things: what people say they are doing with their money, what they fear, and whether the picture they paint matches what the official numbers show.
+That conversation leaves a record. I wanted to read it at scale and ask three things: what people say they are doing with their money, what they fear, and whether the picture they paint matches what the official numbers show.
 
-**This is not a survey.** It is a sample of what people chose to say in public, on three platforms, found through our search words. It leans young, urban and online. The people we can't hear are a large part of Nigeria: everyone offline, most older and rural Nigerians, and conversations in Yoruba, Hausa and Igbo.
+**This is not a survey.** It is a sample of what people chose to say in public, on three platforms, found through my search words. It leans young, urban and online. The people I can't hear are a large part of Nigeria: everyone offline, most older and rural Nigerians, and conversations in Yoruba, Hausa and Igbo.
 
 ---
 
-## How we investigated
+## How I investigated
 
 | Step | What happened |
 |---|---|
 | **Platforms** | TikTok, YouTube and Reddit (r/Nigeria and r/investnaira). X was tested and returned nothing; Facebook was out of scope. |
 | **Period** | 29 May to 29 November 2026, counted month by month. |
-| **What we collected** | Videos and threads found by 27 search words in English and Pidgin, plus 10 Reddit searches. For the top 10 items per platform per month, we collected their comments and replies, and video transcripts. |
+| **What I collected** | Videos and threads found by 27 search words in English and Pidgin, plus 10 Reddit searches. For the top 10 items per platform per month, I collected their comments and replies, and video transcripts. |
 | **Cleaning** | 14,173 rows read → duplicates removed → rows outside the dates or without a Nigerian signal dropped → **12,099 posts**. Usernames replaced by codes, contact details removed. |
-| **Labelling** | Every post given a **topic** (saving, dollars, investing, land or gold, spending, japa, worries, scams, trust and safety, politics, off-topic), a **mood** and a **voice** (who is speaking) by keyword rules in English and Pidgin, checked against posts read one by one. |
-| **Money claims** | Amounts, rates and periods pulled out of comments ("730k at 20%, getting 4k a month"), and checked by hand for errors. |
+| **Labelling** | Every post given a **topic** (saving, dollars, investing, land or gold, spending, japa, worries, scams, trust and safety, politics, off-topic), a **mood** and a **voice** (who is speaking) by keyword rules in English and Pidgin. Tested on 96 posts labelled by an AI assistant from the codebook and reviewed by me: the rules agreed on the topic 69% of the time (target 80%), the mood 77% and the voice 88%. |
+| **Money claims** | Amounts, rates and periods pulled out of comments ("730k at 20%, getting 4k a month"). Two rounds of 50 claims checked for reading errors, drafted by an AI assistant from the codebook and reviewed by me. |
 | **Reality check** | Talk set against the CBN's official exchange rate, NBS inflation and the rates savings apps advertise. |
 
-Most of what we collected is conversation, not content: **91.9% of the posts are comments and replies.** That is where people talk back.
+Most of what I collected is conversation, not content: **91.9% of the posts are comments and replies.** That is where people talk back.
 
 ---
 
@@ -155,7 +155,7 @@ An advertised "up to" rate is a ceiling, with conditions. A past fund return is 
 
 **What this doesn't tell us.** Which option is right for Ada. That depends on risk, how soon she needs the money, tax and fees, which none of this measures. This is an illustration, not advice.
 
-> **Under the hood.** Each month's ₦50,000 earns interest monthly at the yearly rate shown; the "keep up" line runs the same sum at the inflation rate. App rates were read from each company's website, a fund factsheet or a news report on 1 December 2026 (`data/manual/app_rates.csv`). OPay, Cowrywise and the big banks published no rate we could read, so they are not on the chart.
+> **Under the hood.** Each month's ₦50,000 grows month by month at the yearly rate shown; the "keep up" line runs the same sum at the inflation rate. App rates were read from each company's website, a fund factsheet or a news report on 1 December 2026 (`data/manual/app_rates.csv`). OPay, Cowrywise and the big banks published no rate I could read, so they are not on the chart.
 
 ---
 
@@ -171,19 +171,19 @@ Among the posts that are about money, each platform leans a different way.
 - **Reddit is where people talk about leaving.** Japa (moving abroad, or moving back) is **40%** of its money posts.
 - **TikTok looks like a marketplace, but that picture is fragile.** Spending appears to lead at **26%**, but three busy seller-ad videos hold **38%** of it. Take those three out and **worries** lead TikTok instead, at **21%**.
 
-We ran the same test on every platform: drop the three busiest videos or threads and see if the leader survives. YouTube's investing lead does (**43%** without them). So does Reddit's japa lead (**35%**). TikTok's spending lead does not.
+I ran the same test on every platform: drop the three busiest videos or threads and see if the leader survives. YouTube's investing lead does (**43%** without them). So does Reddit's japa lead (**35%**). TikTok's spending lead does not.
 
 ![Six small charts comparing the platforms: share of posts about money, dollar mentions, Pidgin, money claims, possible promoters and comments with 10 or more likes.](exports/findings_pack/charts/beat2b_p7_13_platform_profile.png)
 
 **What this tells us.** There is no single "Nigerian money conversation" online. YouTube gives you the investor's version, Reddit the emigrant's, and TikTok the shopper's and the worrier's. Anyone listening to one platform hears one slice.
 
-**What this doesn't tell us.** What each platform's whole audience thinks. We collected what our search words found and what each platform ranked highest. Topic labels also come from keyword rules that agree with careful reading about 69% of the time (see [finding 7](#7-what-can-we-trust-in-this-data)), so treat these shares as approximate.
+**What this doesn't tell us.** What each platform's whole audience thinks. I collected what my search words found and what each platform ranked highest. Topic labels also come from keyword rules that agree with the reviewed test labels about 69% of the time (see [finding 7](#7-what-can-i-trust-in-this-data)), so treat these shares as approximate.
 
 ---
 
 ## 3. What are they worried about?
 
-A topic appearing in a post does not mean the writer is worried about it. So we kept two measures apart: **what money pressures people name** (keyword counts), and **how they sound** (mood labels).
+A topic appearing in a post does not mean the writer is worried about it. So I kept two measures apart: **what money pressures people name** (keyword counts), and **how they sound** (mood labels).
 
 ![Bar chart of money pressures named in posts: the naira and the dollar 2.6%, food prices 2.1%, rent and housing 1.5%, then can't save, fuel, electricity, pay and jobs, school fees and losing money to an app.](exports/findings_pack/charts/beat3a_p7_04_worries_ranked.png)
 
@@ -213,7 +213,7 @@ If the naira is the top worry, does the conversation move when the rate moves?
 
 Dollar talk sat between **1.6% and 2.5%** of posts in every other month, then jumped to **4.8%** in September. September is also when the official naira was strongest: **₦1,327** per dollar, down from **₦1,366** in June. By November it was back at **₦1,350** (averaged over the 9 trading days published so far).
 
-A single busy thread could produce a spike like that, so we removed September's busiest one. Dollar talk was still **3.3%**, still the highest month.
+A single busy thread could produce a spike like that, so I removed September's busiest one. Dollar talk was still **3.3%**, still the highest month.
 
 So the timing lines up: people talked most about the dollar in the month the naira moved most. Notably, the move was the naira getting *stronger*, which is not what a worry about the dollar usually expects. And one month is one data point.
 
@@ -231,13 +231,13 @@ When people mention a return in a comment, what do they say it is?
 
 ![Dot plot of 77 rates users state, with a median of 19%, against five advertised rates with a median of 17% and lines for inflation at 14.1%, food inflation 19.1%, Treasury bills 16.2%, the bank 12-month deposit 10.5% and the savings deposit 5.4%.](exports/findings_pack/charts/beat5a_p7_03_rates_users_vs_advertised.png)
 
-The rates people quote have a **median of 19%** a year, and the middle half sit between **15% and 25%**. That is above the **17%** median of the five products we could find advertised rates for, and above headline inflation of **14.1%**. **78%** of quoted rates are higher than inflation.
+The rates people quote have a **median of 19%** a year, and the middle half sit between **15% and 25%**. That is above the **17%** median of the five products I could find advertised rates for, and above headline inflation of **14.1%**. **78%** of quoted rates are higher than inflation.
 
 On paper, then, the online conversation is full of returns that beat inflation. Look closer and that confidence thins out:
 
 - Of **109** money claims, **77** mention a rate, but only **5** give the amount, the interest and the period together: enough to check that the sum works.
 - Many quoted rates are questions or hopes ("which fund pays 30%?"), not money anyone received.
-- When we checked 50 claims by hand, **46%** had at least one field read wrong. Most of those errors were in the type of claim; **16%** had a wrong number or were not money claims at all.
+- In a check of 50 claims (drafted by an AI assistant from the codebook and reviewed by me), **46%** had at least one field read wrong. Most of those errors were in the type of claim; **16%** had a wrong number or were not money claims at all.
 
 There are four different things here, and they are easy to confuse:
 
@@ -250,7 +250,7 @@ There are four different things here, and they are easy to confuse:
 
 This data holds the first three. It never holds the fourth.
 
-**What this tells us.** The rates circulating online run higher than what is advertised, and well above what banks pay on average. Inflation-beating returns are the norm in the conversation. Whether they are the norm in people's accounts, we cannot say.
+**What this tells us.** The rates circulating online run higher than what is advertised, and well above what banks pay on average. Inflation-beating returns are the norm in the conversation. Whether they are the norm in people's accounts, I cannot say.
 
 **What this doesn't tell us.** That anyone earned these returns. Every claim is self-reported. Nobody's account was checked, and no app is judged.
 
@@ -268,7 +268,7 @@ The crowd is warier than the scams. **178** posts warn about scams ("ponzi", "sc
 
 What gets attention is a different matter. On TikTok and YouTube, comments about **scams, the dollar and politics** are about twice as likely to reach 5 or more likes (**31–35%**) as the average comment (**15%**). Comments about **land (6%)** and **investing (13%)** rarely do.
 
-We measured it this way on purpose. Counting total likes was misleading: one comment holds **71%** of all the likes on politics comments, so totals measure a viral moment, not a topic.
+I measured it this way on purpose. Counting total likes was misleading: one comment holds **71%** of all the likes on politics comments, so totals measure a viral moment, not a topic.
 
 More charts: [likes by topic](exports/findings_pack/charts/beat6b_p7_10_likes_by_theme.png)
 
@@ -278,7 +278,7 @@ More charts: [likes by topic](exports/findings_pack/charts/beat6b_p7_10_likes_by
 
 ---
 
-## 7. What can we trust in this data?
+## 7. What can I trust in this data?
 
 This is the section to read before quoting any number above.
 
@@ -286,29 +286,27 @@ This is the section to read before quoting any number above.
 
 **Who is missing.** The posts lean young, urban and connected. People offline, most older and rural Nigerians, and anyone writing in Yoruba, Hausa or Igbo are outside this sample. Pidgin is **5.2%** of posts and other languages **3.3%**. The Pidgin figure is a floor, because the rules miss some of it.
 
-**What shaped the sample.** Our 27 search words decided what we found. Each platform's own ranking ("top", "relevance") decided which videos and threads we read most closely: the top 10 per platform per month. This is not a random sample, and 91.9% of it is comments and replies under those items.
+**What shaped the sample.** My 27 search words decided what I found. Each platform's own ranking ("top", "relevance") decided which videos and threads I read most closely: the top 10 per platform per month. This is not a random sample, and 91.9% of it is comments and replies under those items.
 
-**How good the labels are.** Every post's topic, mood and voice came from keyword rules, not from people. To test them, we read 96 posts one by one, posts the rules had never been tuned on, and compared:
+**How good the labels are.** Every post's topic, mood and voice came from keyword rules, not from people. To test them, an AI assistant labelled 96 posts from the codebook, posts the rules had never been tuned on, and I reviewed those labels. Then I compared:
 
-| | Rules agreed with careful reading |
+| | Rules agreed with the reviewed labels |
 |---|---|
 | Topic | **69%** (target: 80%) |
 | Mood | **77%** |
 | Voice (who is speaking) | **88%** |
 
-The topic rules **missed the 80% target**. We kept them rather than pay for a model-based labeller, so every topic share in this report is approximate. The rules are better at telling money talk from everything else (they agreed **78%** of the time on that) than at choosing between money topics.
+The topic rules **missed the 80% target**. I kept them rather than pay for a model-based labeller, so every topic share in this report is approximate. The rules are better at telling money talk from everything else (they agreed **78%** of the time on that) than at choosing between money topics.
 
-**What "checked" means for money claims.** We checked 50 claims to see whether the numbers were read correctly from the text. We did not, and could not, check any claim against anyone's bank or investment account.
+**What "checked" means for money claims.** The claim checks (drafted by an AI assistant from the codebook and reviewed by me) test whether the numbers were read correctly from the text. Nobody checked, or could check, any claim against anyone's bank or investment account.
 
 **What it cost.** Collection used **904** Scrape Atlas credits across the three platforms. TikTok gave **23** clean posts per credit and Reddit **16**. YouTube gave only **6**, partly because each video's exact date had to be fetched one by one (120 of its 438 credits).
 
 ![Credits by platform and purpose: TikTok 283, YouTube 438, Reddit 183.](exports/findings_pack/charts/beat7b_p7_12_credits_by_platform.png)
 
-The posts read one by one to test the rules, and the 50 money claims checked by hand, were drafted with an AI assistant following the project's codebook and accepted by the author.
-
 ---
 
-## What we learned
+## What I learned
 
 ### 1. The conversation watched the exchange rate; prices did the damage
 
@@ -352,7 +350,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 
 ### For savings apps and fintechs
 
-- **Publish the conditions next to the headline rate, with a date.** On the pages we read on 1 December 2026, PiggyVest's and Kuda's "up to" rates showed no date. OPay's OWealth page gave no rate at all, and neither GTBank nor Access Bank published a fixed-deposit rate we could read (`data/manual/app_rates.csv`).
+- **Publish the conditions next to the headline rate, with a date.** Several of the rate pages I read on 1 December 2026 gave an "up to" rate with no date, and some gave no rate at all (details in [Sources and licence](#sources-and-licence)).
 - **Answer the safety question in plain words.** When people take a side on an app, almost half the time they are asking whether their money is safe (12 of 72) or complaining (23 of 72).
 
 ### For researchers and policymakers
@@ -391,7 +389,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 <summary><b>Data cleaning</b></summary>
 
 - 14,173 rows read from the raw files; duplicates removed on platform and post ID (13,437 left).
-- 126 rows dropped for dates: outside 29 May to 29 November 2026, or YouTube videos dated only "about 6 months ago" (13 of 15 such videos we checked were from before 29 May).
+- 126 rows dropped for dates: outside 29 May to 29 November 2026, or YouTube videos dated only "about 6 months ago" (13 of 15 such videos I checked were from before 29 May).
 - 1,212 rows dropped with no Nigerian signal in the post or its parent video or thread (the naira, a Nigerian place, bank or app, Pidgin, or a Nigerian subreddit).
 - **12,099 posts kept.** Each comment keeps a link to its video or thread.
 - A selection rule once matched "japa" inside "Japan"; the 17 off-topic videos it let in were replaced.
@@ -408,7 +406,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 - **Moods:** worried, angry, hopeful, resigned, neutral, humour.
 - **Voices:** creator, ordinary person, promoter, news.
 - **Rules:** keyword and phrase lists per label, in English and Pidgin (`config/codebook.yaml`). A hopeful word after a negation ("not safe") counts as worried. A Reddit thread's topic comes from its title. A comment with no topic words of its own is off-topic unless it is a buyer's question under an ad ("location?"), which takes the ad's topic.
-- **Testing:** the rules were written from 50 agreed posts, adjusted on 150 more, then scored once on a fresh 96 drawn afterwards: topic 69%, mood 77%, voice 88%. One idea, giving every comment its thread's topic, scored worse (66–67%) and was dropped.
+- **Testing:** the rules were written from 50 agreed posts, adjusted on 150 more, then scored once on a fresh 96 drawn afterwards, labelled by an AI assistant from the codebook and reviewed by me: topic 69%, mood 77%, voice 88%. One idea, giving every comment its thread's topic, scored worse (66–67%) and was dropped.
 
 </details>
 
@@ -417,7 +415,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 
 - Amounts ("730k", "₦4,000", "#6million"), rates ("20%", "per annum") and periods ("a month", "daily") pulled from comments, replies and Reddit posts.
 - An **implied rate** (the yearly return a post's own numbers add up to) is computed only when the amount, the interest and the period are all stated. For example, 730k earning 4k a month is about 6.6% a year, tested in `tests/test_claims.py`.
-- Two rounds of 50 hand checks. The first parser was wrong on 72% of claims (it read income as interest), so it was rewritten; the second round, on 50 new claims, found 46% with a field wrong and 16% with a wrong number.
+- Two rounds of 50 checks, drafted by an AI assistant from the codebook and reviewed by me. The first parser was wrong on 72% of claims (it read income as interest), so it was rewritten; the second round, on 50 new claims, found 46% with a field wrong and 16% with a wrong number.
 
 </details>
 
@@ -427,7 +425,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 - **Exchange rate:** the CBN's official central rate, averaged over each month's trading days. November 2026 covers 9 trading days.
 - **Inflation:** year-on-year headline and food inflation from the NBS, published by the CBN, to October 2026.
 - **Bank and Treasury rates:** CBN averages for savings deposits, 12-month deposits and Treasury bills, to September 2026.
-- These series are reused from [(+234) Money Matters](https://github.com/Freedom15dev/naija-money-dashboard) with its own cleaning code, and match its published panel for every month it covers (`data/economy/SOURCES.md`).
+- These series are reused from (+234) Money Matters ([live app](https://money-matters-ng.streamlit.app/) · [code](https://github.com/Freedom15dev/nigeria-money-dashboard)) with its own cleaning code, and match its published panel for every month it covers (`data/economy/SOURCES.md`).
 - **Ada's sums:** ₦50,000 paid in at the start of each month for 12 months, earning interest monthly at the yearly rate; "keeping up" is the same sum at the latest inflation rate. No tax or fees.
 - **The dollar test:** each month's ₦50,000 converted at that month's official average rate, valued at November's rate.
 
@@ -454,7 +452,8 @@ Collection is finished. Everything after it rebuilds from the raw files without 
 py -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
-copy .env.example .env       # SCRAPEATLAS_API_KEY (collection only) and AUTHOR_SALT (any secret phrase)
+copy .env.example .env       # SCRAPEATLAS_API_KEY (collection only) and AUTHOR_SALT: a long random string,
+                             # e.g. py -c "import secrets; print(secrets.token_hex(32))"
 
 python pipeline/run_all.py --dry-run          # lists the collection calls and their cost; makes none
 python pipeline/run_all.py --build            # cleaning, labels, claims, comparison, findings pack, validation
@@ -502,7 +501,7 @@ tests/                   pytest
 ## Data and ethics
 
 - **Public posts only.** Nothing private was collected, and no account was logged into.
-- **No one can be traced from this repo.** Usernames never leave the author's laptop; posts, comments and the samples read by hand stay private, because full comment text can be pasted into a search box and found. What is published is counts, shares and rates (`.gitignore` and `pipeline/validate.py --publish-check` enforce this).
+- **No one can be traced from this repo.** Usernames never leave the author's laptop; posts, comments and the labelled samples stay private, because full comment text can be pasted into a search box and found. What is published is counts, shares and rates (`.gitignore` and `pipeline/validate.py --publish-check` enforce this).
 - **Political talk is counted, never quoted.**
 - **Not a survey.** These posts do not represent all Nigerians, and the report never claims they do.
 - **Claims are claims.** No money claim was checked against any bank or investment account, and no app or bank is judged.
@@ -515,8 +514,8 @@ tests/                   pytest
 ## Sources and licence
 
 - **Posts:** public posts, comments and transcripts from TikTok, YouTube and Reddit, 29 May to 29 November 2026, collected through Scrape Atlas.
-- **Economy:** Central Bank of Nigeria (official exchange rate, money market rates) and NBS inflation published by the CBN, reused from (+234) Money Matters. API addresses and pull dates are in `data/economy/SOURCES.md`.
-- **App rates:** PiggyVest and Kuda from their own websites; ARM from its fund factsheet; PalmPay and Stanbic IBTC from news reports; Cowrywise, OPay and GTBank pages showed no rate we could read. All seen on 1 December 2026; sources in `data/manual/app_rates.csv`.
+- **Economy:** Central Bank of Nigeria (official exchange rate, money market rates) and NBS inflation published by the CBN, reused from (+234) Money Matters ([live app](https://money-matters-ng.streamlit.app/) · [code](https://github.com/Freedom15dev/nigeria-money-dashboard)). API addresses and pull dates are in `data/economy/SOURCES.md`.
+- **App rates:** PiggyVest and Kuda from their own websites, where the "up to" rates showed no date; ARM from its fund factsheet; PalmPay and Stanbic IBTC from news reports. OPay's OWealth page gave no rate, Cowrywise's pages showed no money market fund rate, and GTBank's fixed-deposit page showed no rate. All seen on 1 December 2026; sources in `data/manual/app_rates.csv`.
 - **Built with** the help of an AI coding assistant (Claude).
 
 The Scrape Atlas credits were paid for by the author. This is not a sponsored project.
