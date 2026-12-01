@@ -35,11 +35,11 @@ I read 12,099 public posts, comments and replies from TikTok, YouTube and Reddit
 
 ## The short version
 
-Online, the money worry Nigerians name most is **the naira and the dollar**. It ranks first or second among named money pressures in every month we studied.
+Online, the money worry Nigerians name most is **the naira and the dollar**. It ranks first or second among named money pressures in every month I studied.
 
 But in those six months the official naira barely moved. It went from ₦1,366 per dollar in June to ₦1,350 in November, a change of about 1%, and the naira was slightly *stronger* at the end. Inflation, meanwhile, never fell below **14.1%**, and food inflation peaked at **20.3%** in July.
 
-So the conversation was watching the exchange rate, while the steadier loss was happening to prices. For someone saving ₦50,000 a month, cash and the average bank account lost ground to inflation. Saving in dollars at the official rate went nowhere. Only options paying more than about 14% kept up, and every one I found pays 16% or more, mostly as 'up to' rates. Those rates exist on paper and in people's comments, but most of them are "up to" figures, past fund returns or claims nobody can check.
+So the conversation was watching the exchange rate, while the steadier loss was happening to prices. For someone saving ₦50,000 a month, cash and the average bank account lost ground to inflation. Saving in dollars at the official rate went nowhere. Only options paying more than about 14% kept up, and every one I found pays 16% or more. But most of those are "up to" figures, past fund returns or claims nobody can check.
 
 The rest of this report tests that story, and shows where it holds and where the data is too thin to say.
 
@@ -345,7 +345,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 
 ### For people sharing money advice online
 
-- **Say whether a rate is advertised, past or guaranteed**, and give the amount, period and whether tax was taken. Only 5 of the 109 claims we found gave enough to check the sum.
+- **Say whether a rate is advertised, past or guaranteed**, and give the amount, period and whether tax was taken. Only 5 of the 109 claims I found gave enough to check the sum.
 - **Say when you are selling.** Between 5.3% and 8.1% of money posts look like promotion; readers can't tell which unless the author says so.
 
 ### For savings apps and fintechs
@@ -356,7 +356,7 @@ Ordinary people do most of the talking, promoters are a minority (5.3–8.1%), a
 ### For researchers and policymakers
 
 - **Social listening can add timing, not totals.** Dollar talk moved in the same month as the rate, which suggests online talk can show *when* something is on people's minds. It cannot show how many people, or which people.
-- **Listen across platforms and languages, and check the labels.** Each platform gave a different story, and our topic rules reached 69% agreement, not 80%. Any similar study needs several platforms, Nigerian-language coverage and a hand-checked test set.
+- **Listen across platforms and languages, and check the labels.** Each platform gave a different story, and my topic rules reached 69% agreement, not 80%. Any similar study needs several platforms, Nigerian-language coverage and a hand-checked test set.
 
 ---
 
