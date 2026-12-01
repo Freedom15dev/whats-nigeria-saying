@@ -14,6 +14,7 @@ We read 12,099 public posts, comments and replies from TikTok, YouTube and Reddi
 - [The short version](#the-short-version)
 - [Why this question](#why-this-question)
 - [How we investigated](#how-we-investigated)
+- [How I got the data: Scrape Atlas](#how-i-got-the-data-scrape-atlas)
 - [1. Where should Ada put her money?](#1-where-should-ada-put-her-money)
 - [2. What are Nigerians talking about?](#2-what-are-nigerians-talking-about)
 - [3. What are they worried about?](#3-what-are-they-worried-about)
@@ -67,6 +68,59 @@ That conversation leaves a record. We wanted to read it at scale and ask three t
 | **Reality check** | Talk set against the CBN's official exchange rate, NBS inflation and the rates savings apps advertise. |
 
 Most of what we collected is conversation, not content: **91.9% of the posts are comments and replies.** That is where people talk back.
+
+---
+
+## How I got the data: Scrape Atlas
+
+None of this would be possible by hand. TikTok, YouTube and Reddit each make it hard to
+collect public posts at scale, and each returns data in a different shape. I used
+[Scrape Atlas](https://scrapeatlas.com), an API that collects public posts, comments and
+transcripts from many platforms and returns them in one consistent format. I paid for
+my own credits; this is not a sponsored project.
+
+**How it works**
+
+- **One request, one job.** You ask for something specific: "TikTok videos for this
+  search word", "the comments on this video", "this video's transcript", "this Reddit
+  thread with its replies". Each request returns the items plus a status that says
+  whether the answer is complete or partial.
+- **Credits, not subscriptions.** Each successful request costs credits: 1 for most
+  requests here (a search page, a page of comments, a transcript), 2 for an X search.
+  Failed requests cost nothing. Every response says how many credits it used and how
+  many are left, so the budget can be tracked call by call.
+- **Pages, not everything at once.** A response gives about 10 to 50 items and a
+  bookmark (a "cursor") for the next page. I capped how many pages any video or thread
+  could use.
+- **Dates and regions.** Searches can be limited to a date window, which worked on
+  TikTok and YouTube. The region setting is only a preference: a "Nigeria" search
+  still brought back posts from India and the Philippines, so I filtered for Nigerian
+  posts in my own code.
+
+**What it gave this project**
+
+| Platform | Credits | Clean posts | Posts per credit |
+|---|---|---|---|
+| TikTok | 283 | 6,576 | 23 |
+| Reddit | 183 | 2,889 | 16 |
+| YouTube | 438 | 2,634 | 6 |
+
+YouTube cost the most per post, partly because it only gives dates like "3 months
+ago", so 120 videos' exact dates had to be fetched one by one.
+
+**Where it fell short**
+
+- **X returned nothing,** even for a single word like "piggyvest", so X is not in
+  this study.
+- **Auto-captions misread Pidgin.** Transcripts come from the platforms' own
+  captions; "don fall" (has fallen) came back as "don't fall". I fixed known errors
+  before reading mood.
+- **What you get is what the platform ranks.** Search results follow each platform's
+  "top" or "relevance" order, not a random sample.
+
+All 983 calls, with their cost and result, are in `docs/pull_log.csv`. Only one
+file, `pipeline/client.py`, talks to the API. It enforces a per-run limit and a total
+budget, makes one call at a time and retries once at most.
 
 ---
 
@@ -465,7 +519,7 @@ tests/                   pytest
 - **App rates:** PiggyVest and Kuda from their own websites; ARM from its fund factsheet; PalmPay and Stanbic IBTC from news reports; Cowrywise, OPay and GTBank pages showed no rate we could read. All seen on 1 December 2026; sources in `data/manual/app_rates.csv`.
 - **Built with** the help of an AI coding assistant (Claude).
 
-<!-- Disclosure (CLAUDE.md 4.1): if Scrape Atlas provided the credits, add here "The Scrape Atlas credits for this project were provided by Scrape Atlas. #ad" -->
+The Scrape Atlas credits were paid for by the author. This is not a sponsored project.
 
 Code: [MIT licence](LICENSE). Data keeps each source's own terms.
 
