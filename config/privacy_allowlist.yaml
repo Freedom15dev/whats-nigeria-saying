@@ -1,0 +1,41 @@
+# Words that are NOT scrubbed from text even when an account happens to use them
+# as its name (CLAUDE.md 5.2 rule 3). Apps, banks and topic words are what we analyse.
+# Every search word in search_words.yaml is also allowed automatically.
+# Keep this list short: anything here can appear in shared outputs.
+
+apps_and_banks:
+  - piggyvest
+  - cowrywise
+  - kuda
+  - opay
+  - opaynigeria
+  - palmpay
+  - moniepoint
+  - northquest
+  - northquest finance
+  - risevest
+  - bamboo
+  - chaka
+  - trove
+  - carbon
+  - fairmoney
+  - stanbic ibtc
+  - access bank
+  - gtbank
+  - zenith bank
+  - first bank
+
+topic_words:
+  - naira
+  - dollar
+  - dollars
+  - savings
+  - money
+  - investment
+  - investing
+  - cost of living
+  - naira dollar
+  - japa
+  - nigeria
+  - lagos
+  - abuja

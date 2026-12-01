@@ -1,0 +1,77 @@
+channel,search_group,found_by,calls,credits,failed,items_returned,unique_items,in_period
+reddit,reddit_search,r/Nigeria cost of living,3,3,0,14,14,14
+reddit,reddit_search,r/Nigeria dollar,3,3,0,12,12,12
+reddit,reddit_search,r/Nigeria invest,3,3,0,15,15,15
+reddit,reddit_search,r/Nigeria japa,3,3,0,14,14,14
+reddit,reddit_search,r/Nigeria naira,3,3,0,9,9,9
+reddit,reddit_search,r/Nigeria piggyvest,1,1,0,2,2,2
+reddit,reddit_search,r/Nigeria rent,3,3,0,14,14,14
+reddit,reddit_search,r/Nigeria salary,3,3,0,14,13,14
+reddit,reddit_search,r/Nigeria savings,3,3,0,10,10,10
+reddit,reddit_search,r/Nigeria scam,3,3,0,12,12,12
+reddit,reddit_whole_sub,r/investnaira new,1,1,0,8,8,8
+reddit,reddit_whole_sub,r/investnaira top,2,2,0,8,8,8
+tiktok,dollars_and_rate,black market rate,3,3,0,15,15,15
+tiktok,dollars_and_rate,black market rate naira,2,2,0,4,4,4
+tiktok,dollars_and_rate,dollar rate today,3,3,0,27,27,27
+tiktok,dollars_and_rate,naira dollar savings,3,3,0,16,16,16
+tiktok,dollars_and_rate,naira don fall,3,3,0,14,14,14
+tiktok,dollars_and_rate,save in dollars nigeria,3,3,0,29,29,29
+tiktok,investing,crypto nigeria savings,3,3,0,26,26,26
+tiktok,investing,how to buy shares in nigeria,3,3,0,15,15,15
+tiktok,investing,money market fund nigeria,3,3,0,21,21,21
+tiktok,investing,ngx stocks beginners,1,0,1,0,0,0
+tiktok,investing,nigerian stock market for beginners,1,0,1,0,0,0
+tiktok,investing,treasury bills nigeria,3,3,0,25,25,25
+tiktok,japa,japa savings,3,3,0,22,22,22
+tiktok,japa,relocate abroad savings,3,3,0,18,18,18
+tiktok,land_and_gold,buy land lagos investment,1,0,1,0,0,0
+tiktok,land_and_gold,buying gold in nigeria,3,3,0,19,19,19
+tiktok,land_and_gold,buying land in lagos,3,3,0,20,20,20
+tiktok,land_and_gold,gold investment nigeria,1,0,1,0,0,0
+tiktok,saving_and_apps,cowrywise interest,3,3,0,11,11,11
+tiktok,saving_and_apps,fixed deposit interest nigeria,3,3,0,22,22,22
+tiktok,saving_and_apps,how much interest i made,3,3,0,11,11,11
+tiktok,saving_and_apps,how much interest i made piggyvest cowrywise,3,3,0,7,7,7
+tiktok,saving_and_apps,if you put 100k in piggyvest,3,3,0,8,8,8
+tiktok,saving_and_apps,kuda savings interest,3,3,0,9,9,9
+tiktok,saving_and_apps,opay owealth interest,3,3,0,19,19,19
+tiktok,saving_and_apps,palmpay cashbox interest,1,1,0,0,0,0
+tiktok,saving_and_apps,piggyvest safelock interest,3,3,0,10,10,10
+tiktok,scams_and_trust,can't withdraw my money app,3,3,0,19,19,19
+tiktok,scams_and_trust,can't withdraw my money app nigeria,3,3,0,11,11,11
+tiktok,scams_and_trust,double your money,3,3,0,17,17,17
+tiktok,scams_and_trust,double your money nigeria,3,3,0,15,15,15
+tiktok,scams_and_trust,fake investment platform nigeria,1,0,1,0,0,0
+tiktok,scams_and_trust,investment scam nigeria,1,0,1,0,0,0
+tiktok,scams_and_trust,ponzi nigeria,1,0,1,0,0,0
+tiktok,worries_cost_of_living,cost of living nigeria,3,3,0,27,27,27
+tiktok,worries_cost_of_living,food prices nigeria,3,3,0,29,29,29
+tiktok,worries_cost_of_living,rent lagos,3,3,0,28,28,28
+youtube,dollars_and_rate,black market rate,3,3,0,35,35,35
+youtube,dollars_and_rate,dollar rate today,3,3,0,56,55,56
+youtube,dollars_and_rate,naira dollar savings,3,3,0,49,45,49
+youtube,dollars_and_rate,naira don fall,3,3,0,41,40,41
+youtube,dollars_and_rate,save in dollars nigeria,3,3,0,42,42,42
+youtube,investing,crypto nigeria savings,3,3,0,28,28,28
+youtube,investing,money market fund nigeria,3,3,0,33,33,33
+youtube,investing,ngx stocks beginners,3,3,0,37,37,37
+youtube,investing,treasury bills nigeria,3,3,0,45,45,45
+youtube,japa,japa savings,3,3,0,45,45,45
+youtube,japa,relocate abroad savings,3,3,0,43,42,43
+youtube,land_and_gold,buy land lagos investment,3,3,0,51,51,51
+youtube,land_and_gold,gold investment nigeria,3,3,0,38,38,38
+youtube,saving_and_apps,cowrywise interest,3,3,0,28,28,28
+youtube,saving_and_apps,fixed deposit interest nigeria,3,3,0,48,47,48
+youtube,saving_and_apps,how much interest i made,3,3,0,46,46,46
+youtube,saving_and_apps,if you put 100k in piggyvest,3,3,0,17,17,17
+youtube,saving_and_apps,kuda savings interest,3,3,0,36,36,36
+youtube,saving_and_apps,opay owealth interest,3,3,0,43,43,43
+youtube,saving_and_apps,palmpay cashbox interest,2,2,0,8,8,8
+youtube,saving_and_apps,piggyvest safelock interest,3,3,0,38,38,38
+youtube,scams_and_trust,can't withdraw my money app,3,3,0,48,48,48
+youtube,scams_and_trust,double your money,3,3,0,43,42,43
+youtube,scams_and_trust,ponzi nigeria,3,3,0,42,41,42
+youtube,worries_cost_of_living,cost of living nigeria,3,3,0,42,42,42
+youtube,worries_cost_of_living,food prices nigeria,3,3,0,50,50,50
+youtube,worries_cost_of_living,rent lagos,3,3,0,41,41,41

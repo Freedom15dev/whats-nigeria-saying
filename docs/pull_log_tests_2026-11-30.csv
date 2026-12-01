@@ -1,0 +1,17 @@
+date_utc,channel,endpoint,query_or_target,params,status,items,credits,credits_left,note
+2026-11-30,youtube,youtubeSearch,naira dollar savings,"region=NG type=videos since=2026-05-29 until=2026-11-30",success,16,1,50083,all in window; dates rounded from '3 months ago'
+2026-11-30,youtube,youtubeVideoComments,aRrxIcq07Xo,order=top,success,20,1,50082,8 high yield savings accounts video (23k views)
+2026-11-30,reddit,redditSubredditSearch,r/Nigeria dollar savings naira,"sections=posts since/until window",partial,5,1,50081,only 5 posts matched in 6 months
+2026-11-30,reddit,redditGetComments,r/Nigeria 1ujp468,sort=top,success,25,1,50080,savings thread 87 comments; first page
+2026-11-30,tiktok,tiktokSearchKeyword,naira don fall dollar,"region=NG since/until window",success,10,1,50079,since/until honoured (publish_time was not)
+2026-11-30,tiktok,tiktokVideoTranscript,7693194740610632982,default,success,1,1,50078,Pidgin ASR check
+2026-11-30,tiktok,tiktokVideoComments,7695857576927415574,first page,success,49,1,50077,186k-view explainer; 943 comments total
+2026-11-30,x,twitterSearchPosts,piggyvest fixed savings interest naira,none,partial,0,2,50075,web-index search; no posts
+2026-11-30,x,twitterSearchPosts,piggyvest,none,partial,0,2,50073,no posts again; stopped testing X
+2026-11-30,tiktok,tiktokSearchKeyword,piggyvest cowrywise interest how much i made,"region=NG since/until window",success,2,1,50072,PiggyVest vs Cowrywise video 85k views; search suggestions show what people ask
+2026-11-30,tiktok,tiktokVideoComments,7675413332584877333,first page,success,48,1,50071,7 of 48 comments state amounts or rates
+2026-11-30,tiktok,tiktokSearchKeyword,piggyvest safelock interest,"region=NG since/until",success,5,1,50070,includes a 'where is my money' complaint video
+2026-11-30,tiktok,tiktokSearchKeyword,how much interest i made cowrywise,"region=NG since/until",success,5,1,50069,one video tagged #cowrywiseambassadors
+2026-11-30,tiktok,tiktokSearchKeyword,fixed deposit interest bank 1 million,"region=NG since/until",success,7,1,50068,mostly NOT Nigerian (India, Philippines, southern Africa): region is a preference only
+2026-11-30,tiktok,tiktokVideoComments,7689202740379258132,first page,success,50,1,50067,3 money claims; many safety questions (NDIC/BVN); repeated one-line praise for one app
+2026-11-30,tiktok,tiktokVideoComments,7692395563781786887,first page,success,36,1,50066,withdrawal/lockout complaints; rival app pushed in replies

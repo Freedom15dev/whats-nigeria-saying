@@ -1,0 +1,110 @@
+channel,app_or_bank,product,amount_naira,interest_naira,period,rate_stated,n_rates,implied_rate_pa,kind,month,confidence
+reddit,,,,,,100.0,1,,other,2026-05,medium
+reddit,,,,,,99.88,1,,asking,2026-06,medium
+reddit,,,50000.0,45000.0,month,,0,1080.0,got,2026-06,low
+reddit,Risevest,mutual fund,,,,15.0,1,,complaint,2026-06,medium
+reddit,Risevest,savings account,,,,12.0,4,,asking,2026-07,medium
+reddit,OPay,,10000.0,,,,0,,asking,2026-07,medium
+reddit,,,400000.0,32000.0,,,0,,asking,2026-07,low
+reddit,,,,,,90.0,1,,asking,2026-08,medium
+reddit,,,45000000.0,,,13.0,1,,asking,2026-08,medium
+reddit,,,13800000.0,,,13.0,2,,asking,2026-08,medium
+reddit,,,,,,40.0,3,,asking,2026-08,medium
+reddit,,,,,,30.0,1,,complaint,2026-09,medium
+reddit,,stocks,,,,10.0,1,,complaint,2026-10,medium
+reddit,,locked savings,,,,15.0,1,,asking,2026-09,medium
+reddit,,money market fund,1000000.0,,,,0,,other,2026-10,medium
+reddit,,mutual fund,1500000.0,,,,0,,asking,2026-10,medium
+reddit,,,3000000.0,500000.0,month,,0,200.0,complaint,2026-10,high
+tiktok,,stocks,,,,10.0,1,,asking,2026-06,medium
+tiktok,,,,,,17.0,1,,got,2026-07,medium
+tiktok,Stanbic IBTC; Norrenberger,mutual fund,,,,17.0,1,,complaint,2026-08,medium
+tiktok,Sycamore; Northquest,,1000000.0,,,,0,,other,2026-08,medium
+tiktok,,,,,,100.0,1,,was_promised,2026-09,medium
+tiktok,,,,,,24.0,1,,other,2026-10,medium
+tiktok,,locked savings,1000000.0,,,,0,,other,2026-11,medium
+tiktok,GTBank,,,,,5.0,1,,complaint,2026-08,medium
+tiktok,,,100000000.0,,,27.0,1,,other,2026-08,medium
+tiktok,OPay,,,,,27.0,1,,other,2026-08,medium
+tiktok,,treasury bills,,,,20.0,1,,other,2026-08,medium
+tiktok,Cowrywise,,,,,10.0,1,,other,2026-08,medium
+tiktok,Moniepoint,,,,,20.0,1,,was_promised,2026-08,medium
+tiktok,UBA,,,,,8.0,2,,was_promised,2026-08,medium
+tiktok,,,,,,27.0,1,,was_promised,2026-09,medium
+tiktok,Kuda,,,,,20.0,1,,other,2026-09,medium
+tiktok,Kuda,,51000.0,,,,0,,was_promised,2026-10,medium
+tiktok,,,14000000.0,500000.0,month,15.0,1,42.86,was_promised,2026-09,high
+tiktok,,,13000000.0,500000.0,month,,0,46.15,complaint,2026-09,high
+tiktok,,mutual fund,20000000.0,,,,0,,asking,2026-10,medium
+tiktok,,,100000.0,10000.0,month,,0,120.0,asking,2026-11,high
+youtube,,fixed deposit,,,,13.0,1,,asking,2026-11,medium
+youtube,First Bank,,1000000.0,,,,0,,got,2026-11,medium
+youtube,,,,,,0.015,1,,other,2026-11,medium
+youtube,,,500000000.0,,,15.0,1,,asking,2026-11,medium
+youtube,,money market fund,,,,10.0,2,,other,2026-11,medium
+youtube,,fixed deposit,5000000.0,,,,0,,got,2026-11,medium
+youtube,,fixed deposit,,,,22.0,3,,asking,2026-09,medium
+youtube,,,,,,30.0,2,,was_promised,2026-06,medium
+youtube,,,,,,30.0,1,,asking,2026-06,medium
+youtube,,mutual fund,10000.0,,,,0,,asking,2026-06,medium
+youtube,,,200000.0,,,30.0,1,,other,2026-06,medium
+youtube,,money market fund,10000.0,,,,0,,asking,2026-06,medium
+youtube,Stanbic IBTC,,20000000.0,,,,0,,asking,2026-06,medium
+youtube,,mutual fund,,,,30.0,1,,asking,2026-07,medium
+youtube,Stanbic IBTC,mutual fund,,,,30.0,2,,asking,2026-08,medium
+youtube,,money market fund,,,,20.57,1,,other,2026-09,medium
+youtube,,money market fund,100000.0,,,,0,,asking,2026-09,medium
+youtube,,,,,,1.0,1,,was_promised,2026-09,medium
+youtube,,,,,,18.0,3,,was_promised,2026-09,medium
+youtube,Stanbic IBTC,money market fund,,,,15.75,2,,other,2026-09,medium
+youtube,Stanbic IBTC,money market fund,,,,17.1,1,,other,2026-09,medium
+youtube,,,,,,26.0,1,,got,2026-09,medium
+youtube,UBA,treasury bills,,,,15.47,1,,got,2026-09,medium
+youtube,OPay,,,,,17.0,1,,other,2026-10,medium
+youtube,,mutual fund,5000000.0,,,,0,,asking,2026-09,medium
+youtube,,mutual fund,,,,98.55,1,,was_promised,2026-10,medium
+youtube,,money market fund,7000000.0,,,1.5,1,,complaint,2026-10,medium
+youtube,,money market fund,10000000.0,,,,0,,other,2026-10,medium
+youtube,ARM,mutual fund,1000000.0,,,,0,,asking,2026-10,medium
+youtube,,money market fund,100000000.0,,,,0,,got,2026-06,medium
+youtube,Stanbic IBTC,mutual fund,,,,15.0,1,,asking,2026-06,medium
+youtube,,,5000000.0,,,20.0,4,,complaint,2026-08,medium
+youtube,PiggyVest,locked savings,,,,22.0,3,,complaint,2026-08,medium
+youtube,,,,,,14.0,1,,complaint,2026-08,medium
+youtube,Kuda,fixed deposit,,,,14.0,1,,was_promised,2026-08,medium
+youtube,OPay,locked savings,,,,25.0,2,,asking,2026-08,medium
+youtube,Kuda; OPay,fixed deposit,,,,20.0,1,,asking,2026-08,medium
+youtube,,,,,,15.0,3,,asking,2026-08,medium
+youtube,Kuda,fixed deposit,,,,20.0,1,,asking,2026-08,medium
+youtube,Kuda,,,,,14.0,1,,was_promised,2026-08,medium
+youtube,OPay,locked savings,10000000.0,,,,0,,asking,2026-11,medium
+youtube,Stanbic IBTC; GTBank,money market fund,100000.0,,,,0,,asking,2026-08,medium
+youtube,,mutual fund,4000.0,,,,0,,asking,2026-08,medium
+youtube,GTBank; Zenith Bank; UBA,money market fund,,,,24.0,2,,got,2026-09,medium
+youtube,Stanbic IBTC,money market fund,,,,16.4,1,,other,2026-10,medium
+youtube,Stanbic IBTC,,,,,17.5,1,,other,2026-10,medium
+youtube,,,1000000.0,,,19.0,1,,asking,2026-11,medium
+youtube,,money market fund,,,,100.0,1,,asking,2026-08,medium
+youtube,,mutual fund,65000.0,,,,0,,was_promised,2026-08,medium
+youtube,,money market fund,,,,50.0,1,,other,2026-08,medium
+youtube,Stanbic IBTC,,,,,15.0,1,,other,2026-08,medium
+youtube,Stanbic IBTC,money market fund,,,,15.36,1,,other,2026-08,medium
+youtube,PalmPay,money market fund,200000.0,,,16.0,1,,asking,2026-09,medium
+youtube,PiggyVest,treasury bills,194000000.0,,,,0,,other,2026-06,medium
+youtube,,fixed deposit,,,,20.0,3,,asking,2026-07,medium
+youtube,,mutual fund,29700000.0,,,25.0,1,,got,2026-07,medium
+youtube,Stanbic IBTC,money market fund,50000.0,,,,0,,got,2026-07,medium
+youtube,,money market fund,50000.0,,,,0,,got,2026-07,medium
+youtube,,,55000000.0,,,25.0,1,,other,2026-07,medium
+youtube,,mutual fund,,,,20.0,1,,asking,2026-07,medium
+youtube,,mutual fund,240000.0,,,,0,,asking,2026-08,medium
+youtube,,,,,,25.0,1,,asking,2026-09,medium
+youtube,,money market fund,,,,15.0,2,,other,2026-06,medium
+youtube,,money market fund,,,,20.0,1,,asking,2026-06,medium
+youtube,,,,150000.0,,15.0,2,,asking,2026-09,medium
+youtube,,savings account,,,,3.0,1,,was_promised,2026-11,medium
+youtube,GTBank,money market fund,,,,17.0,1,,was_promised,2026-07,medium
+youtube,ARM,money market fund,200000.0,,,,0,,got,2026-08,medium
+youtube,,stocks,,,,20.0,1,,was_promised,2026-10,medium
+youtube,,stocks,1000000.0,,,,0,,asking,2026-10,medium
+youtube,,,,,,27.0,1,,other,2026-08,medium

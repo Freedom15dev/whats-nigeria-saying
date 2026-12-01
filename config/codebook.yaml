@@ -1,0 +1,145 @@
+# Codebook (CLAUDE.md 5.3 and 5.4): the labels and the rules that assign them.
+#
+# Written from the agreed definitions and the 50-post development sheet
+# (data/labels/dev_labels_50.csv). The 150 hand labels (data/labels/hand_labels_150.csv)
+# are a held-out test: these lists are never tuned on them.
+#
+# Patterns are Python regular expressions, matched case-insensitively against the
+# post text (mood: against text_pidgin_fixed). `strong` scores 2, `words` scores 1;
+# each pattern counts once per post. The highest theme score wins; ties go to the
+# theme listed first in `theme_order`. A comment with no theme words of its own
+# takes its video's or thread's theme only when it is an enquiry ("interested",
+# "location?", "how much"); otherwise it is off-topic.
+
+themes: [saving, dollars, investing, land_or_gold, spending, japa, worries, scams,
+         trust_and_safety, politics, off_topic]
+moods: [worried, angry, hopeful, resigned, neutral, humour]
+voices: [creator, ordinary, promoter, news]
+
+definitions:
+  saving: Keeping money in naira, in a bank, savings app or fixed deposit
+  dollars: Buying or holding dollars, or talk about the exchange rate
+  investing: Stocks, treasury bills, funds, crypto, pensions
+  land_or_gold: Buying land, property or gold to hold value
+  spending: Spending now, big purchases, buying food
+  japa: Leaving Nigeria, saving to leave, or moving back
+  worries: Prices, rent, fuel, school fees, can't save, no future
+  scams: '"Double your money" offers, fake investments, or warnings about them'
+  trust_and_safety: Is my money safe with this bank or app? Withdrawals, NDIC, BVN, money taken
+  politics: Blaming or praising a government or politician. Count it; never quote it
+  off_topic: Not about money
+
+theme_order: [politics, scams, trust_and_safety, japa, dollars, land_or_gold, investing,
+              saving, worries, spending]
+
+theme_rules:
+  saving:
+    strong: ['piggy ?vest|piggvest', 'cowry ?wise', '\bkuda\b', 'owealth', 'cashbox', 'safelock',
+             'fixed (deposit|savings)', 'savings? (account|app|plan|interest|platform)s?',
+             'high[- ]yield', 'target savings', 'emergency fund', 'naira vault', 'flex ?naira',
+             'per annum|\bp\.a\b', 'interest rates?']
+    words: ['\bsav(e|es|ed|ing|ings)\b', '\binterest\b', '\bopay\b', 'palm ?pay', 'moniepoint',
+            'fairmoney', '\bbank account\b', '\byield\b', '\block(ed)?\b', '\bvault\b']
+  dollars:
+    strong: ['\bdollars?\b', '\busd\b', '\$\s?\d', 'exchange rate', 'black market', 'parallel market',
+             '\bbdc\b', '\baboki\b', '\bforex\b', '\bfx\b', 'devalu', 'naira to (the )?dollar',
+             'dollar to (the )?naira', 'currenc(y|ies)',
+             'naira (has fallen|don fall|is falling|falls?|rise|rises|rising|gain\w*|appreciat\w*|depreciat\w*|stronger|weaker)']
+    words: ['\bpounds?\b', '\beuros?\b', 'rate today', '\bdomiciliary\b']
+  investing:
+    strong: ['\binvest\w*', '\bstocks?\b', '\bshares\b|share price', '\bngx\b', '\bnse\b', 'dividend',
+             '\bipo\b', 'treasury bills?', '\bt-?bills?\b', 'money market', 'mutual funds?', '\bmm+fs?\b',
+             'equity funds?', '\bbonds?\b', '\bcrypto\w*', 'bitcoin', '\bbtc\b', '\busdt\b', 'portfolio',
+             '\bpension', '\brsa\b', '\bbamboo\b', 'risevest', '\btrove\b', '\bchaka\b', 'afrinvest',
+             'commercial paper', '\betfs?\b', 'stock (market|exchange)']
+    words: ['\breturns?\b', 'compound\w*', '\bfunds?\b', 'passive income']
+  land_or_gold:
+    strong: ['\blands?\b', '\bplots?\b', 'real[- ]estate', '\bpropert(y|ies)\b', '\bacres?\b',
+             'c of o', '\bgold\b', 'jewel\w*', '\bkarat\b', '\b18k\b', 'hallmark']
+    words: ['\bestate\b', '\bsurvey\b', '\bduplex\b', '\bbungalow\b', '\bbuild(ing)? (a|my) house\b']
+  spending:
+    strong: ['iphone', 'airpods', 'shopping', '\bspent\b', '\bspend\w*', 'groceries', 'food ?stuffs?',
+             '\bcartons?\b', '\bdeliver\w*', 'bag of rice', '\bpurchase\w*']
+    words: ['\bbuy(ing)?\b', '\bbought\b', 'price list', '\bcheap\b', '\bdiscount\b', '\bpromo\b',
+            '\bfor rent\b', '\bhouse hunting\b']
+  japa:
+    strong: ['\bjapa(s|ing|ed|-ing)?\b', 'relocat\w*', '\babroad\b', '\bvisas?\b', 'diaspora', 'move back', 'moving back',
+             'go back home', '(leave|leaving|left) nigeria', 'travel(l?ed)? out', 'emigrat\w*', 'immigra\w*',
+             'work permit', '\bielts\b', '\bcanada\b', '\buk\b', 'united kingdom', '\bthe west\b']
+    words: ['\beurope\b', '\bamerica\b', '\busa\b', '\bgermany\b', '\bschengen\b', '\bflights?\b']
+  worries:
+    strong: ['cost of living', 'can''?t afford|cannot afford|\bafford\w*', 'inflation', '\bhunger\b', '\bhungry\b',
+             '\bsuffer\w*', 'survival', 'no future', '(do not|don''?t|cannot|can''?t) see (any|a) future', '\bdoomed\b', '\bbroke\b', 'school fees', 'light bills?',
+             '\bnepa\b', '\btariff', '\bfuel\b', '\bpetrol\b', 'food prices?', 'prices? of (food|things|everything)',
+             'skyrocket\w*', 'minimum wage', '\bborrow\w*', '\bexpensive\b', '\bhardship\b',
+             '(save|saving) what money', 'which money', "y'?all saving", 'you dey save']
+    words: ['\bprices?\b', '\brent\b', '\bsalary\b', '\bexpenses?\b', '\btransport\b', 'this country',
+            '\btomato\w*', '\bpepper\b', '\bgarri\b', '\bcostly\b', '\bpoorer\b']
+  scams:
+    strong: ['\bscam\w*', 'ponzi', '\bfraud\w*', 'double your money', '\bmmm\b', '\bcbex\b', '\bfake\b',
+             '\b419\b', 'yahoo ?boy', 'too good to be true', '\bna lie\b', '\bcrash(ed)?\b']
+    words: ['\blegit\b', '\bguaranteed?\b', 'daily (pay|returns?|income)', 'pays? (you )?daily']
+  trust_and_safety:
+    strong: ['took my money', 'my money (is |don )?gone', "can'?t withdraw|cannot withdraw|unable to withdraw",
+             '\bwithdraw\w*', '\bndic\b', '\bbvn\b', '\bdebited\b', '\bdeducted\b',
+             'account (is |was )?(frozen|restricted|blocked)', 'customer (care|service)', '\breversal\b',
+             '\bhacked\b', 'is (it|this|my money) safe', 'necessary evil',
+             '(can''?t|cannot) see (the|my) money', '(they|bank) took my']
+    words: ['\btrust(ed|ing|s|worthy)?\b', '\bsecure\b', '\bscared\b']
+  politics:
+    strong: ['tinubu', 'buhari', '\bobi\b', 'peter ?obi', 'atiku', '\bapc\b', '\bpdp\b', 'labour party', '\bndc\b',
+             '\bgovernment\b', '\bgovt\b', '\bfg\b', '\bpresident\b', '\[president\]', '\bsenat\w*', '\bgovernor\b',
+             '\bminister\b', '\belection\w*', '\bvot(e|es|ing)\b', 'subsidy', 'administration', 'first lady',
+             'corrupt\w*', '\bwike\b', 'sanwo', '\bpolitic\w*']
+    words: ['(?<!monetary )\bpolicy\b', '\bleaders?(hip)?\b', '\bsharia\b', '\bbandits?\b', '\bresign\b']
+
+# Checked before the theme scores. A joke about Jesus "saving" is not about savings.
+theme_overrides:
+  off_topic: ['jesus (who )?saves', 'only jesus']
+
+# A comment with no theme words of its own takes its video's/thread's theme when it is
+# an enquiry like these; otherwise it is off-topic.
+# context_inherit: a comment with no theme words of its own also takes its video's or
+# thread's theme, unless it is praise/thanks or has no words (emoji only). Added after
+# the first test (67%): most misses were replies whose meaning comes from the thread.
+context_inherit: false      # tested on the 150 dev posts: 68% off, 66-67% on (3, 5, 8 words). Left off.
+context_min_words: 5        # 'First', 'Woww', 'hi' do not inherit
+thread_body_min_score: 4    # a Reddit thread's theme comes from its title; the body counts only when strongly about money
+enquiry: ['^\W*(i''?m |i am )?interested', '\blocation\b', 'where (is|are) (you|your)', 'where do you',
+          '\bavailable\b', 'how much (is|for|per)', 'whatsapp', 'send (me )?(your )?(number|details|account)',
+          '\bdm\b', '\binbox\b', 'how (do|can) i (buy|get|order|invest|join|start)', 'real price']
+
+# Mood: first match wins, in this order. Mood reads text_pidgin_fixed.
+mood_order: [angry, humour, resigned, worried, hopeful]
+mood_rules:
+  angry: ['idiot', 'buffoon', 'wicked', '\bshame\w*', 'corrupt\w*', '\bthie(f|ves|ving)\b', 'useless', 'nonsense',
+          'rubbish', '\bstupid\b', '\bfool\w*', 'took my', 'they took', 'how come', 'should resign',
+          'out of touch', '😡', '🤬', 'messed up', '\bcheat\w*', 'reduced it', 'tax to',
+          'keeps borrowing', 'let them', 'return subsidy', '\bthe worst\b']
+  humour: ['😂', '🤣', '😹', '😅', '😆', '\blol\b', '\blmao\w*', '\bhaha\w*', '\bhehe\b', 'jesus (who )?saves', 'only jesus']
+  resigned: ['no future', '(do not|don''?t|cannot|can''?t) see (any|a) future', 'doomed', 'survival mode', 'cycle continues', 'nothing (we|you) can do', 'we are finished',
+             'don finish', '\bsuffering\b', 'give up', 'gave up', 'lose your mind', '😩', '😪', '(save|saving) what money',
+             '\bhopeless\b']
+  worried: ['scared', 'afraid', '\bfear\w*', 'worried', '\bworry\b', 'concern\w*', 'blood of jesus', '\bpanic\w*',
+            '\bwarn\w*', 'before e go', 'mistakes? costing', 'making you poorer', '\bcoma\b', '\bfall(s|ing|en)?\b',
+            'rising again', '\bdrop\w*', '\bexpensive\b', 'have to borrow', 'de fear me']
+  hopeful: ['\bgreat\b', '\blove\b', '\bbest\b', '\bhope\b', "can'?t wait", 'congrat\w*', '\bgrow\w*',
+            'passive income', 'high[- ]yield', 'i want to invest', '\bsafe\b', 'till 20\d\d']
+# A hopeful word right after a negation ("not safe", "no hope") counts as worried.
+negation: "\\b(not|no|never|isn'?t|aren'?t|wasn'?t|don'?t|doesn'?t|can'?t|cannot)\\W+(\\w+\\W+){0,2}$"
+# Praise or thanks with no money theme is neutral (as P50: "God bless this guy").
+praise: ['thank', 'god bless', "you'?re the best|you are the best", 'well done', 'great (video|info|content|analysis)',
+         '\bnice\b', 'beautiful', 'love (the|this|your) (video|content|editing|episode)']
+
+# Voice. Videos and transcripts start as creator; Reddit threads as ordinary (a person
+# asking); comments as ordinary. A comment by the video's or thread's own author takes
+# the voice of that video or thread.
+voice_rules:
+  promoter: ['\[phone\]', 'whatsapp', '\bdm me\b', '\binbox me\b', 'consultation', '\[link\]',
+             'i can help you (invest|trade|earn)', 't\.me/', 'link in (my )?bio', 'check (my|the) bio',
+             '\bfor sale\b', 'plots? available', 'we (sell|buy|deliver|repair)', '\bour (shop|store|office)\b',
+             'order now', 'call us', 'contact us', 'limited (offer|slots|quantity)', 'rush this offer',
+             '\bper plot\b']
+  news: ['\bnews\b', '\bbreaking\b', 'nairametrics', '\bpunch\b', 'channels ?tv', '\barise\b', '\bbbc\b',
+         '\btvc\b', 'premium times', 'legit\.ng', 'business ?day', 'vanguard', 'the cable', 'source:',
+         '\bfalls to\b', "as nigeria'?s"]

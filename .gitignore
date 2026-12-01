@@ -1,0 +1,47 @@
+# What goes on GitHub: CLAUDE.md section 14.
+# Folders that can hold post-level data are closed by default; each aggregate table is
+# let in on purpose with a "!" line. A new file in data/processed/, data/labels/ or
+# exports/ stays private until someone adds it here.
+
+# Secrets and the private build brief
+.env
+CLAUDE.md
+doc/
+
+# Raw API responses hold usernames
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed data: aggregate tables only (no post text, post IDs, author hashes or permalinks)
+data/processed/*
+!data/processed/coverage_by_month.csv
+!data/processed/coverage_by_search_word.csv
+!data/processed/clean_report.csv
+!data/processed/tiktok_search_suggestions.csv
+!data/processed/label_agreement.csv
+!data/processed/monthly_talk.csv
+!data/processed/rates_compared.csv
+!data/processed/app_mentions_monthly.csv
+!data/processed/money_claims_public.csv
+!data/processed/findings_ranked.csv
+!data/processed/explore_*.csv
+!data/processed/platforms_*.csv
+
+# Hand-label samples hold full post text (label_agreement.csv in data/processed/ is public)
+data/labels/
+
+# Exports: only the findings pack is public; the loose p7_*/p8_* files are working copies
+exports/*
+!exports/findings_pack/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local editor / agent tooling
+.qodo/
+.vscode/
+.claude/

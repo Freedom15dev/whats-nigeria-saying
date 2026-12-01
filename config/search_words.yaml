@@ -1,0 +1,65 @@
+# Search words, grouped by sub-question (CLAUDE.md 1 and 4.3).
+# DRAFT: the starting list from the brief, waiting for Freedom's review before phase 2.
+# Every collected item records which word found it (found_by).
+
+dollars_and_rate:          # sub-question 1 and 4
+  english: ["naira dollar savings", "dollar rate today", "save in dollars nigeria", "black market rate"]
+  pidgin: ["naira don fall"]
+
+saving_and_apps:           # sub-questions 1 and 4 (money claims)
+  english:
+    - "piggyvest safelock interest"
+    - "cowrywise interest"
+    - "how much interest i made"
+    - "if you put 100k in piggyvest"
+    - "fixed deposit interest nigeria"
+    - "kuda savings interest"
+    - "opay owealth interest"
+    - "palmpay cashbox interest"
+  pidgin: []
+
+investing:                 # sub-question 1
+  english: ["treasury bills nigeria", "money market fund nigeria", "ngx stocks beginners", "crypto nigeria savings"]
+  pidgin: []
+
+land_and_gold:             # sub-question 1
+  english: ["buy land lagos investment", "gold investment nigeria"]
+  pidgin: []
+
+worries_cost_of_living:    # sub-question 2
+  english: ["cost of living nigeria", "food prices nigeria", "rent lagos"]
+  pidgin: []
+
+japa:                      # sub-question 1
+  english: ["japa savings", "relocate abroad savings"]
+  pidgin: []
+
+scams_and_trust:           # sub-question 5
+  english: ["double your money", "ponzi nigeria", "can't withdraw my money app"]
+  pidgin: []
+
+# TikTok-only second pass (30 Nov). The original words stay above for YouTube.
+# - refused: TikTok blocks these for logged-out viewers (restricted_page); reworded.
+# - anchored: generic English words that found no Nigerian posts; a Nigerian word added.
+tiktok_rewords:
+  # A list = tried in order; "stock market" and "scam" were refused again.
+  refused:
+    "ngx stocks beginners": ["nigerian stock market for beginners", "how to buy shares in nigeria"]
+    "buy land lagos investment": "buying land in lagos"
+    "gold investment nigeria": "buying gold in nigeria"
+    "ponzi nigeria": ["investment scam nigeria", "fake investment platform nigeria"]
+  anchored:
+    "black market rate": "black market rate naira"
+    "double your money": "double your money nigeria"
+    "can't withdraw my money app": "can't withdraw my money app nigeria"
+    "how much interest i made": "how much interest i made piggyvest cowrywise"
+
+# Reddit (CLAUDE.md 4.2): phrase search inside r/Nigeria finds almost nothing, and
+# "top" posts in r/Nigeria are not about money (phase 1 test). So: single money words
+# searched in r/Nigeria sorted by comment count, plus r/investnaira's own posts.
+reddit:
+  search_subreddit: Nigeria
+  search_words: [naira, dollar, savings, invest, piggyvest, "cost of living", japa, scam, salary, rent]
+  whole_subreddits:
+    - {subreddit: investnaira, sort: new}
+    - {subreddit: investnaira, sort: top, timeframe: year}

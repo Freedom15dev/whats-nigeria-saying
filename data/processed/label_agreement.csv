@@ -1,0 +1,13 @@
+set,n,measure,agreement
+dev (50),50,theme (main),0.84
+dev (50),50,theme (rule's main is the hand main or second),0.9
+dev (50),50,mood,0.9
+dev (50),50,voice,0.94
+dev 2 (150),150,theme (main),0.68
+dev 2 (150),150,theme (rule's main is the hand main or second),0.733
+dev 2 (150),150,mood,0.74
+dev 2 (150),150,voice,0.947
+fresh test (96),96,theme (main),0.688
+fresh test (96),96,theme (rule's main is the hand main or second),0.729
+fresh test (96),96,mood,0.771
+fresh test (96),96,voice,0.875

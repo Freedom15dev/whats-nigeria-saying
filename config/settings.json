@@ -1,0 +1,20 @@
+{
+  "period": {
+    "start": "2026-05-29",
+    "end": "2026-11-29"
+  },
+  "max_requests_per_run": 100,
+  "max_pages_per_target": 3,
+  "total_credit_budget": 3000,
+  "phase_budgets": {
+    "2": 300,
+    "3": 1200
+  },
+  "api": {
+    "base_url": "https://api.scrapeatlas.com",
+    "auth_header": "x-api-key",
+    "request_timeout_seconds": 60,
+    "default_retry_wait_seconds": 10,
+    "max_retry_wait_seconds": 120
+  }
+}

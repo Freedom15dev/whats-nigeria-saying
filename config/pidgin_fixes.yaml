@@ -1,0 +1,11 @@
+# Pidgin and auto-caption fixes, applied before mood labelling (CLAUDE.md 5.4).
+# Starter entries from the brief; extended in phase 5. Watch negation.
+
+fixes:
+  "don fall": "has fallen"
+  "dey": "is/are"
+  "no be": "is not"
+
+# Known auto-caption misreads (30 Nov transcript test)
+caption_misreads:
+  "don't fall": "don fall"   # only inside naira/dollar context; check by hand

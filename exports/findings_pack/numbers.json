@@ -1,0 +1,212 @@
+{
+  "posts_clean": 12099,
+  "posts_by_channel": {
+    "tiktok": 6576,
+    "reddit": 2889,
+    "youtube": 2634
+  },
+  "comments_and_replies_share": 91.9,
+  "pidgin_share": 5.2,
+  "other_language_share": 3.3,
+  "money_posts": 4271,
+  "agreement_fresh_test": {
+    "theme": 0.688,
+    "mood": 0.771,
+    "voice": 0.875,
+    "n": 96
+  },
+  "claims": {
+    "total": 109,
+    "with_rate": 77,
+    "with_implied_rate": 5,
+    "hand_check_error_rate": 0.46,
+    "hand_check_number_error_rate": 0.16
+  },
+  "credits": {
+    "total_three_platforms": 904,
+    "TikTok": 283,
+    "YouTube": 438,
+    "Reddit": 183,
+    "posts_per_credit": {
+      "TikTok": 23.2,
+      "YouTube": 6.0,
+      "Reddit": 15.8
+    }
+  },
+  "rows_dropped": {
+    "3a dropped: YouTube 'about 6 months ago' without an exact date": 107,
+    "3b dropped: outside 29 May to 29 Nov, or no date": 19,
+    "4a dropped: no Nigerian signal in the row or its parent": 1212
+  },
+  "ada": {
+    "name": "Ada",
+    "age": 27,
+    "city": "Lagos",
+    "income": 250000,
+    "monthly_saving": 50000,
+    "keep_up_value": 644777,
+    "inflation": 14.06,
+    "inflation_month": "2026-10",
+    "options": [
+      {
+        "option": "Cash at home",
+        "rate_pa": 0.0,
+        "after_12_months": 600000,
+        "keeps_up_with_prices": false
+      },
+      {
+        "option": "Bank savings account (CBN average)",
+        "rate_pa": 5.36,
+        "after_12_months": 617281,
+        "keeps_up_with_prices": false
+      },
+      {
+        "option": "Bank 12-month deposit (CBN average)",
+        "rate_pa": 10.5,
+        "after_12_months": 633605,
+        "keeps_up_with_prices": false
+      },
+      {
+        "option": "Kuda Fixed Savings (up to)",
+        "rate_pa": 16.0,
+        "after_12_months": 650821,
+        "keeps_up_with_prices": true
+      },
+      {
+        "option": "Treasury bills (CBN average)",
+        "rate_pa": 16.24,
+        "after_12_months": 651567,
+        "keeps_up_with_prices": true
+      },
+      {
+        "option": "Stanbic IBTC money market fund (past return)",
+        "rate_pa": 16.57,
+        "after_12_months": 652592,
+        "keeps_up_with_prices": true
+      },
+      {
+        "option": "ARM money market fund (past return)",
+        "rate_pa": 17.24,
+        "after_12_months": 654669,
+        "keeps_up_with_prices": true
+      },
+      {
+        "option": "PiggyVest SafeLock (up to)",
+        "rate_pa": 19.5,
+        "after_12_months": 661651,
+        "keeps_up_with_prices": true
+      },
+      {
+        "option": "PalmPay CashBox (up to, news report)",
+        "rate_pa": 20.0,
+        "after_12_months": 663190,
+        "keeps_up_with_prices": true
+      }
+    ]
+  },
+  "dollar_test": {
+    "months": "2026-06 to 2026-11",
+    "put_in": 300000,
+    "dollars_bought": 222.07,
+    "dollars_worth_naira": 299742,
+    "rate_first": 1366.49,
+    "rate_last": 1349.79,
+    "deposit_rate": 10.5,
+    "deposit_worth": 308896,
+    "note": "official CBN rate (monthly average; November = 9 trading days); street rates differ; no fees counted"
+  },
+  "findings": [
+    {
+      "id": "pidgin",
+      "strength": "solid",
+      "finding": "Pidgin is rare in written money talk: 8% of TikTok posts, 3% on Reddit, 1% on YouTube (a floor: the language rule misses some Pidgin)."
+    },
+    {
+      "id": "dollar_peak",
+      "strength": "solid",
+      "finding": "Dollar talk peaked in September (4.8% of posts); the official naira was strongest in September (₦1,327 per dollar). Other months: 1.6–2.5%. Robustness: without its single busiest thread, September is still 3.3% (still the highest month)."
+    },
+    {
+      "id": "worries_top",
+      "strength": "solid",
+      "finding": "Of the money pressures people name, the naira and the dollar come up most (2.7% of posts a month on average), then food prices (2.0%) and rent and housing (1.7%). School fees barely appear (0.1%)."
+    },
+    {
+      "id": "cost",
+      "strength": "solid",
+      "finding": "The 904 credits on the three platforms bought 12,099 clean posts: 23 per credit on TikTok, 16 on Reddit, 6 on YouTube."
+    },
+    {
+      "id": "apps",
+      "strength": "solid",
+      "finding": "Few app mentions take a side: of 340 mentions, 37 praise, 23 complain, 12 ask whether an app is safe."
+    },
+    {
+      "id": "rate_path",
+      "strength": "solid",
+      "finding": "The official rate went from ₦1,366 in June to ₦1,327 in September, then back to ₦1,350 in November (9 trading days)."
+    },
+    {
+      "id": "money_share",
+      "strength": "indicative",
+      "finding": "Most collected posts are not about money: 51% of YouTube posts are, 38% of Reddit's, 35% of TikTok's."
+    },
+    {
+      "id": "mood",
+      "strength": "indicative",
+      "finding": "Most money talk has no clear feeling (neutral: TikTok 87%, YouTube 77%, Reddit 65%). Reddit is the angriest (13% angry)."
+    },
+    {
+      "id": "platform_themes",
+      "strength": "indicative",
+      "finding": "Each platform's money talk leans a different way: investing leads YouTube (46%, still 43% without its 3 busiest threads); japa leads Reddit (40%, still 35% without its 3 busiest threads)."
+    },
+    {
+      "id": "promoters",
+      "strength": "indicative",
+      "finding": "Promoters make up between 5.3% and 8.1% of money posts; ordinary people 77%, creators 17%. Promoters are most common on TikTok (up to 11% of its posts)."
+    },
+    {
+      "id": "likes_theme",
+      "strength": "indicative",
+      "finding": "Comments on scams, dollars and politics are about twice as likely to reach 5+ likes (31–35%) as the average comment (15%); land and investing comments least (6%, 13%). TikTok and YouTube only. Total likes are not used: one comment holds 71% of all politics likes."
+    },
+    {
+      "id": "scam_warnings",
+      "strength": "indicative",
+      "finding": "Scam warnings far outnumber scam promises: 178 posts warn (ponzi, scam, CBEX), 13 make promises."
+    },
+    {
+      "id": "claims_rare",
+      "strength": "indicative",
+      "finding": "People quote rates far more than full sums: 77 of 109 money claims state a rate; only 5 give amount, interest and period together."
+    },
+    {
+      "id": "rates_quoted",
+      "strength": "indicative",
+      "finding": "Rates people quote have a median of 19% a year (middle half 15–25%), against 17% advertised (5 products) and headline inflation of 14.1%. 78% of quoted rates are above inflation."
+    },
+    {
+      "id": "beliefs",
+      "strength": "indicative",
+      "finding": "Beliefs are rarely spelled out: the most repeated ('Dollars are the safe place for savings', 'Saving in naira makes you poorer') appear in 8 posts each."
+    },
+    {
+      "id": "likes_reddit",
+      "strength": "weak",
+      "finding": "Reddit comments are the most liked: 23% have 10 or more likes, against 10% on TikTok and 8% on YouTube."
+    },
+    {
+      "id": "claims_asking",
+      "strength": "weak",
+      "finding": "Of 109 money claims, 43 are questions ('which fund pays 30%?'), 12 say what someone got."
+    },
+    {
+      "id": "themes_tiktok",
+      "strength": "weak",
+      "finding": "TikTok's apparent lead, spending (26%), rests on a few videos: its 3 busiest hold 38% of it. Without them worries leads (21%)."
+    }
+  ],
+  "youtube_exact_dates_fetched": 120,
+  "top_n_per_platform_month": 10
+}

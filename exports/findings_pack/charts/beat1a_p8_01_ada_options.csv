@@ -1,0 +1,10 @@
+option,rate_pa,note,after_12_months,keeps_up_with_prices
+Cash at home,0.0,no interest,600000,False
+Bank savings account (CBN average),5.36,"CBN, 2026-09",617281,False
+Bank 12-month deposit (CBN average),10.5,"CBN, 2026-09",633605,False
+Kuda Fixed Savings (up to),16.0,"up to, advertised, seen 2026-12-01",650821,True
+Treasury bills (CBN average),16.24,"CBN, 2026-09",651567,True
+Stanbic IBTC money market fund (past return),16.57,"past return, not a promise, seen 2026-12-01",652592,True
+ARM money market fund (past return),17.24,"past return, not a promise, seen 2026-12-01",654669,True
+PiggyVest SafeLock (up to),19.5,"up to, advertised, seen 2026-12-01",661651,True
+"PalmPay CashBox (up to, news report)",20.0,"up to, advertised, seen 2026-12-01",663190,True

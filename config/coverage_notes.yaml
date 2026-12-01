@@ -1,0 +1,6 @@
+# Notes for channel/month cells with no rows (CLAUDE.md 10: validate.py stops the run
+# when a cell is empty without a note here). Format:
+#   tiktok:
+#     "2026-05": "only 29-31 May in the period; no video with a Nigerian signal"
+# None needed as of phase 4 (30 Nov 2026): every cell has rows.
+{}
