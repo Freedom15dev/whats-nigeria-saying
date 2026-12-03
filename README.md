@@ -5,7 +5,7 @@
 
 I read 12,099 public posts, comments and replies from TikTok, YouTube and Reddit, written between 29 May and 29 November 2026, to find out what Nigerians say about protecting their money. Then I set that talk against the official naira rate, inflation and the returns savings products actually advertise.
 
-[Findings pack](exports/findings_pack/) · [Notebooks](notebooks/) · [Methodology](#methodology) · [Data and ethics](#data-and-ethics) · [Reproduce it](#reproduce-it)
+**Read the article: [I Went Through 12,099 Nigerian Conversations About Money](https://www.linkedin.com/pulse/i-went-through-12099-nigerian-conversations-money-heres-freedom-oboh-kinaf)** · [Findings pack](exports/findings_pack/) · [Notebooks](notebooks/) · [Methodology](#methodology) · [Data and ethics](#data-and-ethics) · [Reproduce it](#reproduce-it)
 
 ---
 
